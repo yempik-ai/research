@@ -1,0 +1,111 @@
+{
+  "profile": "tabular-data-package",
+  "name": "yempik-research-manifattura-commessa-2025-pilota",
+  "title": "Manifattura italiana su commessa 2025: pilota 10 bilanci ufficiali (Torino, Brescia, Bergamo)",
+  "version": "1.0.0",
+  "homepage": "https://www.yempik.com/ricerca/commesse-manifattura",
+  "created": "2026-12-10",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Raffaele Zarrelli",
+      "role": "author",
+      "organization": "Yempik",
+      "path": "https://www.yempik.com/raffaele-zarrelli"
+    },
+    {
+      "title": "Yempik Research",
+      "role": "publisher",
+      "path": "https://www.yempik.com/ricerca/commesse-manifattura"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Registro Imprese (InfoCamere) - 9 bilanci d'esercizio ufficiali al 31/12/2025 estratti il 10/12/2026",
+      "path": "https://www.registroimprese.it"
+    },
+    {
+      "title": "Fidia S.p.A. - Relazione Finanziaria Annuale 2025 pubblica (Investor Relations)",
+      "path": "https://www.fidia.it"
+    }
+  ],
+  "resources": [
+    {
+      "name": "pilota-10-bilanci-2025",
+      "path": "pilota-10-bilanci-2025.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "azienda",
+            "type": "string",
+            "description": "Ragione sociale della società analizzata."
+          },
+          {
+            "name": "provincia",
+            "type": "string",
+            "description": "Sigla provincia della sede legale (TO, BS, BG)."
+          },
+          {
+            "name": "principio_contabile",
+            "type": "string",
+            "description": "Principio contabile adottato nel bilancio 2025 (OIC o IFRS)."
+          },
+          {
+            "name": "esercizio",
+            "type": "integer",
+            "description": "Anno di esercizio chiuso al 31 dicembre."
+          },
+          {
+            "name": "dipendenti_medi_art2427",
+            "type": "number",
+            "description": "Numero medio di dipendenti ex art. 2427, c. 1, n. 15 c.c. (per Tiesse Robot ripartizione al 31/12/2025 su 80 addetti; media annua 78,97)."
+          },
+          {
+            "name": "colletti_bianchi",
+            "type": "number",
+            "description": "Somma di dirigenti, quadri e impiegati dalla tabella organico della Nota Integrativa."
+          },
+          {
+            "name": "operai",
+            "type": "number",
+            "description": "Numero medio di operai dalla tabella organico della Nota Integrativa."
+          },
+          {
+            "name": "pct_colletti_bianchi",
+            "type": "number",
+            "description": "Quota percentuale del personale d'ufficio e tecnico sul totale dipendenti."
+          },
+          {
+            "name": "giorni_rimanenze",
+            "type": "integer",
+            "description": "(Totale rimanenze al 31/12/2025 / Ricavi delle vendite e delle prestazioni 2025) * 365."
+          },
+          {
+            "name": "copertura_acconti_pct",
+            "type": "string",
+            "description": "Rapporto percentuale tra acconti clienti (voce D.6 OIC) e rimanenze totali; N/D quando lo schema IFRS non espone una riga separata."
+          },
+          {
+            "name": "menzione_ai_relazione",
+            "type": "string",
+            "description": "Classificazione testuale dell'adozione AI nella Relazione sulla Gestione 2025: si_operativo, solo_macro, no."
+          },
+          {
+            "name": "nota_pubblica",
+            "type": "string",
+            "description": "Sintesi fattuale di contesto tratta dai documenti di bilancio pubblici."
+          }
+        ]
+      }
+    }
+  ]
+}
