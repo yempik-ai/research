@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  
+  <style>
+    .bg { fill: #F0EFEA; }
+    .rule { stroke: #DEDDD6; stroke-width: 1; }
+    .rule-strong { stroke: #101110; stroke-width: 1.25; }
+    .kicker { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; letter-spacing: 0.08em; fill: #61615B; font-weight: 500; }
+    .title { font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; font-size: 28px; font-weight: 400; fill: #101110; letter-spacing: -0.02em; }
+    .subtitle { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; fill: #52524C; }
+    .label { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; fill: #101110; font-weight: 500; }
+    .label-muted { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #61615B; }
+    .val { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; fill: #101110; font-weight: 600; }
+    .val-light { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #F5F5F2; font-weight: 600; }
+    .footer { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #61615B; }
+    .brand { font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #101110; letter-spacing: -0.02em; }
+    .accent-dot { fill: #E9683C; }
+    .bar-orange { fill: #E9683C; }
+    .bar-ink { fill: #101110; }
+    .bar-muted { fill: #8C8C84; }
+    .bar-sand { fill: #D5D3C9; }
+    .ref-line { stroke: #101110; stroke-width: 1.5; stroke-dasharray: 4 4; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1000" height="620" />
+  <polygon points="0,0 982,0 1000,18 1000,620 18,620 0,602" fill="#F0EFEA" stroke="#DEDDD6" stroke-width="1.5"/>
+  <rect x="44" y="34" width="36" height="3" fill="#E9683C"/>
+  <text class="kicker" x="44" y="60">YEMPIK RESEARCH 2026 / FIGURE 01 / AVERAGE HEADCOUNT (ART. 2427 ITALIAN CIVIL CODE)</text>
+  <text class="title" x="44" y="96">Six in ten employees work in offices, not on the shop floor</text>
+  <text class="subtitle" x="44" y="122">Share of executives, managers, and technical/office staff (10 statutory FY 2025 filings, 1,192.5 avg employees).</text>
+  <line class="rule" x1="44" y1="140" x2="956" y2="140"/>
+  
+    <rect x="240" y="152" width="12" height="12" class="bar-orange"/>
+    <text class="label-muted" x="258" y="163">OFFICE &amp; ENGINEERING (%)</text>
+    <rect x="465" y="152" width="12" height="12" class="bar-sand"/>
+    <text class="label-muted" x="483" y="163">SHOP FLOOR (%)</text>
+    <line class="ref-line" x1="613.5899999999999" y1="176" x2="613.5899999999999" y2="540"/>
+    <text class="val" x="619.5899999999999" y="172">Avg 59.3%</text>
+  
+      <text class="label" x="224" y="203" text-anchor="end">Automha (BG)</text>
+      <rect x="240" y="188" width="510.3" height="22" class="bar-orange"/>
+      <rect x="750.3" y="188" width="119.7" height="22" class="bar-sand"/>
+      <text class="val" x="882" y="203">81.0%</text>
+    
+      <text class="label" x="224" y="238" text-anchor="end">Saet (TO)</text>
+      <rect x="240" y="223" width="483.2" height="22" class="bar-orange"/>
+      <rect x="723.2" y="223" width="146.8" height="22" class="bar-sand"/>
+      <text class="val" x="882" y="238">76.7%</text>
+    
+      <text class="label" x="224" y="273" text-anchor="end">Fidia (TO)</text>
+      <rect x="240" y="258" width="461.2" height="22" class="bar-orange"/>
+      <rect x="701.2" y="258" width="168.8" height="22" class="bar-sand"/>
+      <text class="val" x="882" y="273">73.2%</text>
+    
+      <text class="label" x="224" y="308" text-anchor="end">Tiesse Robot (BS)</text>
+      <rect x="240" y="293" width="417.1" height="22" class="bar-orange"/>
+      <rect x="657.1" y="293" width="212.9" height="22" class="bar-sand"/>
+      <text class="val" x="882" y="308">66.2%</text>
+    
+      <text class="label" x="224" y="343" text-anchor="end">Faccin (BS)</text>
+      <rect x="240" y="328" width="371.1" height="22" class="bar-orange"/>
+      <rect x="611.1" y="328" width="258.9" height="22" class="bar-sand"/>
+      <text class="val" x="882" y="343">58.9%</text>
+    
+      <text class="label" x="224" y="378" text-anchor="end">Buffoli (BS)</text>
+      <rect x="240" y="363" width="347.8" height="22" class="bar-orange"/>
+      <rect x="587.8" y="363" width="282.2" height="22" class="bar-sand"/>
+      <text class="val" x="882" y="378">55.2%</text>
+    
+      <text class="label" x="224" y="413" text-anchor="end">Belotti (BG)</text>
+      <rect x="240" y="398" width="326.3" height="22" class="bar-orange"/>
+      <rect x="566.3" y="398" width="303.7" height="22" class="bar-sand"/>
+      <text class="val" x="882" y="413">51.8%</text>
+    
+      <text class="label" x="224" y="448" text-anchor="end">Eurotherm (TO)</text>
+      <rect x="240" y="433" width="323.8" height="22" class="bar-orange"/>
+      <rect x="563.8" y="433" width="306.2" height="22" class="bar-sand"/>
+      <text class="val" x="882" y="448">51.4%</text>
+    
+      <text class="label" x="224" y="483" text-anchor="end">Vigel (TO)</text>
+      <rect x="240" y="468" width="315.0" height="22" class="bar-orange"/>
+      <rect x="555.0" y="468" width="315.0" height="22" class="bar-sand"/>
+      <text class="val" x="882" y="483">50.0%</text>
+    
+      <text class="label" x="224" y="518" text-anchor="end">Gnutti (BS)</text>
+      <rect x="240" y="503" width="253.3" height="22" class="bar-orange"/>
+      <rect x="493.3" y="503" width="376.7" height="22" class="bar-sand"/>
+      <text class="val" x="882" y="518">40.2%</text>
+    
+  <line class="rule" x1="44" y1="566" x2="956" y2="566"/>
+  <text class="footer" x="44" y="594">Source: Yempik Research (2026) from FY 2025 InfoCamere filings &amp; Fidia IR (CC BY 4.0)</text>
+  <text class="footer" x="956" y="594" text-anchor="end">yempik.com/en/research/custom-order-manufacturing</text>
+</svg>

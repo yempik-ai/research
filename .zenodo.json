@@ -1,0 +1,36 @@
+{
+  "title": "Yempik Research: Italian Custom-Order Manufacturing 2025 (10 Statutory Financial Statements Pilot)",
+  "description": "Open dataset, reproducible verification script, editorial charts, and statutory extraction methodology analyzing FY 2025 official financial statements of 10 Italian engineer-to-order machinery and industrial plant builders across Turin, Brescia, and Bergamo (EUR 359.3M combined revenues, 1,192.5 average employees). Measures white-collar vs shop-floor workforce mix (art. 2427 Italian Civil Code), inventory days, customer advances coverage (OIC line D.6), and operational AI adoption documented in Management Reports.",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Zarrelli, Raffaele",
+      "affiliation": "Yempik (Turin, Italy)"
+    }
+  ],
+  "keywords": [
+    "Italian manufacturing",
+    "engineer-to-order",
+    "manifattura su commessa",
+    "statutory financial statements",
+    "OIC",
+    "IFRS",
+    "artificial intelligence adoption",
+    "industrial benchmark",
+    "open data",
+    "Yempik Research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.yempik.com/ricerca/commesse-manifattura",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.yempik.com/en/research/custom-order-manufacturing",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

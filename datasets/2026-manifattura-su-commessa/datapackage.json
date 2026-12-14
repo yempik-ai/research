@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "yempik-research-manifattura-commessa-2025-pilota",
   "title": "Manifattura italiana su commessa 2025: pilota 10 bilanci ufficiali (Torino, Brescia, Bergamo)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage": "https://www.yempik.com/ricerca/commesse-manifattura",
   "created": "2026-12-10",
   "licenses": [
@@ -106,6 +106,14 @@
           }
         ]
       }
+    },
+    {
+      "name": "pilota-10-bilanci-2025-json",
+      "path": "pilota-10-bilanci-2025.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "Machine-readable JSON distribution containing verified pilot aggregates and all 10 company records."
     }
   ]
 }
