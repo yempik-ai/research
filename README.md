@@ -10,7 +10,7 @@ All public datasets, scripts, and charts in this repository are released under *
 
 | Version | Study | Scope | Interactive reports | Datasets & code |
 | --- | --- | --- | --- | --- |
-| `v1.0.1` (2026-12-14) | **Italian Custom-Order Manufacturing (FY 2025 Filings)** | 10 official 31/12/2025 financial statements across Turin, Brescia, and Bergamo (EUR 359.3M combined revenues, 1,192.5 avg employees) | [IT Report](DOI: 10.5281/zenodo.25187852, https://www.yempik.com/ricerca/commesse-manifattura) / [EN Report](https://www.yempik.com/en/research/custom-order-manufacturing) | [CSV](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.csv) / [JSON](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.json) / [Verifier](./scripts/verify_pilota.py) |
+| `v1.0.1` (2026-12-14) | **Italian Custom-Order Manufacturing (FY 2025 Filings)** | 10 official 31/12/2025 financial statements across Turin, Brescia, and Bergamo (EUR 359.3M combined revenues, 1,192.5 avg employees) | [IT Report](https://www.yempik.com/ricerca/commesse-manifattura) / [EN Report](https://www.yempik.com/en/research/custom-order-manufacturing) | [CSV](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.csv) / [JSON](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.json) / [Verifier](./scripts/verify_pilota.py) |
 
 ---
 
@@ -64,7 +64,7 @@ Any cited company wishing to provide context notes, clarifications, or project u
 
 ## About Yempik
 
-- Interactive report (Italian): [DOI: 10.5281/zenodo.25187852, https://www.yempik.com/ricerca/commesse-manifattura](DOI: 10.5281/zenodo.25187852, https://www.yempik.com/ricerca/commesse-manifattura)
+- Interactive report (Italian): [https://www.yempik.com/ricerca/commesse-manifattura](https://www.yempik.com/ricerca/commesse-manifattura)
 - Interactive report (English): [https://www.yempik.com/en/research/custom-order-manufacturing](https://www.yempik.com/en/research/custom-order-manufacturing)
 - Methodology: [METHODOLOGY.md](./METHODOLOGY.md)
 - Yempik website: [https://www.yempik.com](https://www.yempik.com)
