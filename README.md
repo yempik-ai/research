@@ -1,6 +1,7 @@
 # Yempik Research
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25187852.svg)](https://doi.org/10.5281/zenodo.25187852)
+[![Hugging Face Datasets](https://img.shields.io/badge/Hugging_Face-Dataset-FFD21E?logo=huggingface&logoColor=101110)](https://huggingface.co/datasets/Yempik/italian-custom-order-manufacturing-2026)
 
 Open datasets, reproducible verification scripts, editorial charts, and statutory extraction methodology for **Yempik Research**, the applied industrial observatory of [Yempik](https://www.yempik.com) (Turin, Italy).
 
@@ -10,7 +11,7 @@ All public datasets, scripts, and charts in this repository are released under *
 
 | Version | Study | Scope | Interactive reports | Datasets & code |
 | --- | --- | --- | --- | --- |
-| `v1.0.1` (2026-12-14) | **Italian Custom-Order Manufacturing (FY 2025 Filings)** | 10 official 31/12/2025 financial statements across Turin, Brescia, and Bergamo (EUR 359.3M combined revenues, 1,192.5 avg employees) | [IT Report](https://www.yempik.com/ricerca/commesse-manifattura) / [EN Report](https://www.yempik.com/en/research/custom-order-manufacturing) | [CSV](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.csv) / [JSON](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.json) / [Verifier](./scripts/verify_pilota.py) |
+| `v1.0.1` (2026-12-14) | **Italian Custom-Order Manufacturing (FY 2025 Filings)** | 10 official 31/12/2025 financial statements across Turin, Brescia, and Bergamo (EUR 359.3M combined revenues, 1,192.5 avg employees) | [IT Report](https://www.yempik.com/ricerca/commesse-manifattura) / [EN Report](https://www.yempik.com/en/research/custom-order-manufacturing) | [CSV](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.csv) / [JSON](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.json) / [Hugging Face](https://huggingface.co/datasets/Yempik/italian-custom-order-manufacturing-2026) / [Verifier](./scripts/verify_pilota.py) |
 
 ---
 
