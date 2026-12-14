@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  
+  <style>
+    .bg { fill: #F0EFEA; }
+    .rule { stroke: #DEDDD6; stroke-width: 1; }
+    .rule-strong { stroke: #101110; stroke-width: 1.25; }
+    .kicker { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; letter-spacing: 0.08em; fill: #61615B; font-weight: 500; }
+    .title { font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; font-size: 28px; font-weight: 400; fill: #101110; letter-spacing: -0.02em; }
+    .subtitle { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; fill: #52524C; }
+    .label { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; fill: #101110; font-weight: 500; }
+    .label-muted { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #61615B; }
+    .val { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; fill: #101110; font-weight: 600; }
+    .val-light { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #F5F5F2; font-weight: 600; }
+    .footer { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #61615B; }
+    .brand { font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #101110; letter-spacing: -0.02em; }
+    .accent-dot { fill: #E9683C; }
+    .bar-orange { fill: #E9683C; }
+    .bar-ink { fill: #101110; }
+    .bar-muted { fill: #8C8C84; }
+    .bar-sand { fill: #D5D3C9; }
+    .ref-line { stroke: #101110; stroke-width: 1.5; stroke-dasharray: 4 4; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1000" height="620" />
+  <polygon points="0,0 982,0 1000,18 1000,620 18,620 0,602" fill="#F0EFEA" stroke="#DEDDD6" stroke-width="1.5"/>
+  <rect x="44" y="34" width="36" height="3" fill="#E9683C"/>
+  <text class="kicker" x="44" y="60">YEMPIK RESEARCH 2026 / FIGURA 02 / CAPITALE CIRCOLANTE E ACCONTI</text>
+  <text class="title" x="44" y="96">202,3 milioni fermi in magazzino, coperti al 66,6% dagli acconti</text>
+  <text class="subtitle" x="44" y="122">Giorni di rimanenze sul fatturato 2025 e copertura tramite acconti clienti (voce D.6 OIC). Arancione: copertura oltre il 100%.</text>
+  <line class="rule" x1="44" y1="140" x2="956" y2="140"/>
+  
+    <rect x="44" y="152" width="12" height="12" class="bar-orange"/>
+    <text class="label-muted" x="62" y="163">ACCONTI &gt;= 100% DELLE RIMANENZE</text>
+    <rect x="355" y="152" width="12" height="12" class="bar-ink"/>
+    <text class="label-muted" x="373" y="163">ACCONTI &lt; 100% O IFRS</text>
+    <line class="ref-line" x1="481" y1="190" x2="481" y2="546"/>
+    <text class="val" x="489" y="186">Aggregato 205 gg</text>
+    <text class="label-muted" x="956" y="186" text-anchor="end">ACCONTI / RIM.</text>
+  
+      <text class="label" x="219" y="216" text-anchor="end">Automha (BG)</text>
+      <rect x="235" y="202" width="500.4" height="20" class="bar-ink"/>
+      <rect x="742.4" y="202" width="62" height="19" fill="#F0EFEA"/>
+      <text class="val" x="745.4" y="216">417 gg</text>
+      <text class="val" x="956" y="216" text-anchor="end" fill="#61615B">78,6%</text>
+    
+      <text class="label" x="219" y="250" text-anchor="end">Vigel (TO)</text>
+      <rect x="235" y="236" width="416.4" height="20" class="bar-ink"/>
+      <rect x="658.4" y="236" width="62" height="19" fill="#F0EFEA"/>
+      <text class="val" x="661.4" y="250">347 gg</text>
+      <text class="val" x="956" y="250" text-anchor="end" fill="#61615B">5,6%</text>
+    
+      <text class="label" x="219" y="284" text-anchor="end">Buffoli (BS)</text>
+      <rect x="235" y="270" width="355.2" height="20" class="bar-ink"/>
+      <rect x="597.2" y="270" width="62" height="19" fill="#F0EFEA"/>
+      <text class="val" x="600.2" y="284">296 gg</text>
+      <text class="val" x="956" y="284" text-anchor="end" fill="#61615B">75,1%</text>
+    
+      <text class="label" x="219" y="318" text-anchor="end">Gnutti (BS)</text>
+      <rect x="235" y="304" width="255.6" height="20" class="bar-ink"/>
+      <rect x="497.6" y="304" width="62" height="19" fill="#F0EFEA"/>
+      <text class="val" x="500.6" y="318">213 gg</text>
+      <text class="val" x="956" y="318" text-anchor="end" fill="#61615B">48,1%</text>
+    
+      <text class="label" x="219" y="352" text-anchor="end">Saet (TO)</text>
+      <rect x="235" y="338" width="229.2" height="20" class="bar-ink"/>
+      <rect x="471.2" y="338" width="62" height="19" fill="#F0EFEA"/>
+      <text class="val" x="474.2" y="352">191 gg</text>
+      <text class="val" x="956" y="352" text-anchor="end" fill="#61615B">82,8%</text>
+    
+      <text class="label" x="219" y="386" text-anchor="end">Faccin (BS)</text>
+      <rect x="235" y="372" width="158.4" height="20" class="bar-orange"/>
+      <rect x="400.4" y="372" width="62" height="19" fill="#F0EFEA"/>
+      <text class="val" x="403.4" y="386">132 gg</text>
+      <text class="val" x="956" y="386" text-anchor="end" fill="#101110">107,3%</text>
+    
+      <text class="label" x="219" y="420" text-anchor="end">Belotti (BG)</text>
+      <rect x="235" y="406" width="96.0" height="20" class="bar-ink"/>
+      <rect x="338.0" y="406" width="62" height="19" fill="#F0EFEA"/>
+      <text class="val" x="341.0" y="420">80 gg</text>
+      <text class="val" x="956" y="420" text-anchor="end" fill="#61615B">69,2%</text>
+    
+      <text class="label" x="219" y="454" text-anchor="end">Fidia (TO)</text>
+      <rect x="235" y="440" width="94.8" height="20" class="bar-ink"/>
+      <rect x="336.8" y="440" width="62" height="19" fill="#F0EFEA"/>
+      <text class="val" x="339.8" y="454">79 gg</text>
+      <text class="val" x="956" y="454" text-anchor="end" fill="#61615B">38,7%</text>
+    
+      <text class="label" x="219" y="488" text-anchor="end">Tiesse Robot (BS)</text>
+      <rect x="235" y="474" width="92.4" height="20" class="bar-ink"/>
+      <rect x="334.4" y="474" width="62" height="19" fill="#F0EFEA"/>
+      <text class="val" x="337.4" y="488">77 gg</text>
+      <text class="val" x="956" y="488" text-anchor="end" fill="#61615B">N/D (IFRS)</text>
+    
+      <text class="label" x="219" y="522" text-anchor="end">Eurotherm (TO)</text>
+      <rect x="235" y="508" width="67.2" height="20" class="bar-orange"/>
+      <rect x="309.2" y="508" width="62" height="19" fill="#F0EFEA"/>
+      <text class="val" x="312.2" y="522">56 gg</text>
+      <text class="val" x="956" y="522" text-anchor="end" fill="#101110">153,7%</text>
+    
+  <line class="rule" x1="44" y1="566" x2="956" y2="566"/>
+  <text class="footer" x="44" y="594">Fonte: Yempik Research (2026) su bilanci 2025 InfoCamere e Fidia IR (CC BY 4.0)</text>
+  <text class="footer" x="956" y="594" text-anchor="end">yempik.com/ricerca/commesse-manifattura</text>
+</svg>

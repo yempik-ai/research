@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  
+  <style>
+    .bg { fill: #F0EFEA; }
+    .rule { stroke: #DEDDD6; stroke-width: 1; }
+    .rule-strong { stroke: #101110; stroke-width: 1.25; }
+    .kicker { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; letter-spacing: 0.08em; fill: #61615B; font-weight: 500; }
+    .title { font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; font-size: 28px; font-weight: 400; fill: #101110; letter-spacing: -0.02em; }
+    .subtitle { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; fill: #52524C; }
+    .label { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; fill: #101110; font-weight: 500; }
+    .label-muted { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #61615B; }
+    .val { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; fill: #101110; font-weight: 600; }
+    .val-light { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #F5F5F2; font-weight: 600; }
+    .footer { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #61615B; }
+    .brand { font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #101110; letter-spacing: -0.02em; }
+    .accent-dot { fill: #E9683C; }
+    .bar-orange { fill: #E9683C; }
+    .bar-ink { fill: #101110; }
+    .bar-muted { fill: #8C8C84; }
+    .bar-sand { fill: #D5D3C9; }
+    .ref-line { stroke: #101110; stroke-width: 1.5; stroke-dasharray: 4 4; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1000" height="620" />
+  <polygon points="0,0 982,0 1000,18 1000,620 18,620 0,602" fill="#F0EFEA" stroke="#DEDDD6" stroke-width="1.5"/>
+  <rect x="44" y="34" width="36" height="3" fill="#E9683C"/>
+  <text class="kicker" x="44" y="60">YEMPIK RESEARCH 2026 / FIGURA 03 / AI NELLE RELAZIONI SULLA GESTIONE 2025</text>
+  <text class="title" x="44" y="96">Solo 3 costruttori su 10 documentano progetti AI operativi</text>
+  <text class="subtitle" x="44" y="122">Classificazione testuale dei 10 fascicoli di bilancio 2025: i casi più profittevoli non citano ancora l'AI.</text>
+  <line class="rule" x1="44" y1="140" x2="956" y2="140"/>
+  
+    <rect x="44" y="168" width="269.59999999999997" height="44" class="bar-orange"/>
+    <text class="val-light" x="60" y="195">3 / 10 OPERATIVO (30%)</text>
+    <rect x="317.59999999999997" y="168" width="178.4" height="44" class="bar-muted"/>
+    <text class="val-light" x="331.59999999999997" y="195">2 / 10 MACRO</text>
+    <rect x="500" y="168" width="456" height="44" class="bar-ink"/>
+    <text class="val-light" x="516" y="195">5 / 10 NESSUNA MENZIONE DELL'AI (50%)</text>
+  
+      <rect x="44" y="244" width="912" height="82" fill="#F5F5F2" stroke="#DEDDD6" stroke-width="1"/>
+      <rect x="44" y="244" width="6" height="82" class="bar-orange"/>
+      <text class="label" x="68" y="274" style="font-size:17px">Progetto AI operativo dichiarato</text>
+      <text class="val" x="936" y="274" text-anchor="end" style="font-size:18px">3 / 10 (30%)</text>
+      <text class="subtitle" x="68" y="302" style="font-size:14px">Saet (InduAgent AI, DocAI)  |  Fidia (ASK FIDIA)  |  Buffoli Transfer (R&amp;S AI)</text>
+    
+      <rect x="44" y="344" width="912" height="82" fill="#F5F5F2" stroke="#DEDDD6" stroke-width="1"/>
+      <rect x="44" y="344" width="6" height="82" class="bar-muted"/>
+      <text class="label" x="68" y="374" style="font-size:17px">Citazione solo macroeconomica</text>
+      <text class="val" x="936" y="374" text-anchor="end" style="font-size:18px">2 / 10 (20%)</text>
+      <text class="subtitle" x="68" y="402" style="font-size:14px">Tiesse Robot  |  Vigel (solo paragrafo scenario PIL / WEO)</text>
+    
+      <rect x="44" y="444" width="912" height="82" fill="#F5F5F2" stroke="#DEDDD6" stroke-width="1"/>
+      <rect x="44" y="444" width="6" height="82" class="bar-ink"/>
+      <text class="label" x="68" y="474" style="font-size:17px">Nessun riferimento all'AI nel bilancio 2025</text>
+      <text class="val" x="936" y="474" text-anchor="end" style="font-size:18px">5 / 10 (50%)</text>
+      <text class="subtitle" x="68" y="502" style="font-size:14px">Belotti (31,6% EBITDA)  |  Gnutti Transfer (+22,6%)  |  Automha  |  Faccin  |  Eurotherm (+23%)</text>
+    
+  <line class="rule" x1="44" y1="566" x2="956" y2="566"/>
+  <text class="footer" x="44" y="594">Fonte: Yempik Research (2026) su bilanci 2025 InfoCamere e Fidia IR (CC BY 4.0)</text>
+  <text class="footer" x="956" y="594" text-anchor="end">yempik.com/ricerca/commesse-manifattura</text>
+</svg>
