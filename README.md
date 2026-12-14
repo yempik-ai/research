@@ -1,5 +1,7 @@
 # Yempik Research
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25187852.svg)](https://doi.org/10.5281/zenodo.25187852)
+
 Open datasets, reproducible verification scripts, editorial charts, and statutory extraction methodology for **Yempik Research**, the applied industrial observatory of [Yempik](https://www.yempik.com) (Turin, Italy).
 
 All public datasets, scripts, and charts in this repository are released under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE)** so journalists, researchers, industrial associations, and executives can verify every aggregate figure and reuse the tables and charts with attribution.
@@ -8,7 +10,7 @@ All public datasets, scripts, and charts in this repository are released under *
 
 | Version | Study | Scope | Interactive reports | Datasets & code |
 | --- | --- | --- | --- | --- |
-| `v1.0.1` (2026-12-14) | **Italian Custom-Order Manufacturing (FY 2025 Filings)** | 10 official 31/12/2025 financial statements across Turin, Brescia, and Bergamo (EUR 359.3M combined revenues, 1,192.5 avg employees) | [IT Report](https://www.yempik.com/ricerca/commesse-manifattura) / [EN Report](https://www.yempik.com/en/research/custom-order-manufacturing) | [CSV](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.csv) / [JSON](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.json) / [Verifier](./scripts/verify_pilota.py) |
+| `v1.0.1` (2026-12-14) | **Italian Custom-Order Manufacturing (FY 2025 Filings)** | 10 official 31/12/2025 financial statements across Turin, Brescia, and Bergamo (EUR 359.3M combined revenues, 1,192.5 avg employees) | [IT Report](DOI: 10.5281/zenodo.25187852, https://www.yempik.com/ricerca/commesse-manifattura) / [EN Report](https://www.yempik.com/en/research/custom-order-manufacturing) | [CSV](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.csv) / [JSON](./datasets/2026-manifattura-su-commessa/pilota-10-bilanci-2025.json) / [Verifier](./scripts/verify_pilota.py) |
 
 ---
 
@@ -52,7 +54,7 @@ print(df[["azienda", "provincia", "pct_colletti_bianchi", "giorni_rimanenze", "m
 
 GitHub exposes structured APA and BibTeX citations via [`CITATION.cff`](./CITATION.cff), and `.zenodo.json` is configured for Zenodo DOI archiving on each release. Standard attribution:
 
-> Yempik Research (2026), "Manifattura su commessa: sei addetti su dieci lavorano in ufficio. Analisi su 10 bilanci ufficiali 2025 tra Torino, Brescia e Bergamo (v1.0)", edited by Raffaele Zarrelli, https://www.yempik.com/ricerca/commesse-manifattura
+> Yempik Research (2026), "Manifattura su commessa: sei addetti su dieci lavorano in ufficio. Analisi su 10 bilanci ufficiali 2025 tra Torino, Brescia e Bergamo (v1.0)", edited by Raffaele Zarrelli, DOI: 10.5281/zenodo.25187852, https://www.yempik.com/ricerca/commesse-manifattura
 
 ## Editorial policy, scope limits, and rectifications
 
@@ -62,7 +64,7 @@ Any cited company wishing to provide context notes, clarifications, or project u
 
 ## About Yempik
 
-- Interactive report (Italian): [https://www.yempik.com/ricerca/commesse-manifattura](https://www.yempik.com/ricerca/commesse-manifattura)
+- Interactive report (Italian): [DOI: 10.5281/zenodo.25187852, https://www.yempik.com/ricerca/commesse-manifattura](DOI: 10.5281/zenodo.25187852, https://www.yempik.com/ricerca/commesse-manifattura)
 - Interactive report (English): [https://www.yempik.com/en/research/custom-order-manufacturing](https://www.yempik.com/en/research/custom-order-manufacturing)
 - Methodology: [METHODOLOGY.md](./METHODOLOGY.md)
 - Yempik website: [https://www.yempik.com](https://www.yempik.com)
