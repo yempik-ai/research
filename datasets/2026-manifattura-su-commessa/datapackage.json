@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "yempik-research-manifattura-commessa-2025-pilota",
   "title": "Manifattura italiana su commessa 2025: pilota 10 bilanci ufficiali (Torino, Brescia, Bergamo)",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "homepage": "https://www.yempik.com/ricerca/commesse-manifattura",
   "created": "2026-12-10",
   "licenses": [
@@ -43,6 +43,7 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
+        "missingValues": ["", "N/D"],
         "fields": [
           {
             "name": "azienda",
@@ -67,7 +68,7 @@
           {
             "name": "dipendenti_medi_art2427",
             "type": "number",
-            "description": "Numero medio di dipendenti ex art. 2427, c. 1, n. 15 c.c. (per Tiesse Robot ripartizione al 31/12/2025 su 80 addetti; media annua 78,97)."
+            "description": "Numero medio di dipendenti ex art. 2427, c. 1, n. 15 c.c. (per Tiesse Robot media annua 78,97 arrotondata a 79,0; la ripartizione per qualifica in bilancio è puntuale al 31/12/2025 su 80 addetti)."
           },
           {
             "name": "colletti_bianchi",
@@ -77,22 +78,22 @@
           {
             "name": "operai",
             "type": "number",
-            "description": "Numero medio di operai dalla tabella organico della Nota Integrativa."
+            "description": "Numero di operai dalla tabella organico della Nota Integrativa."
           },
           {
             "name": "pct_colletti_bianchi",
             "type": "number",
-            "description": "Quota percentuale del personale d'ufficio e tecnico sul totale dipendenti."
+            "description": "Quota percentuale di colletti bianchi arrotondata half-up a 1 decimale: colletti_bianchi / dipendenti_medi_art2427 * 100 per 9 imprese; per Tiesse Robot S.p.A. calcolata sul totale puntuale di 80 addetti al 31/12/2025 (53 / 80 = 66,3%)."
           },
           {
             "name": "giorni_rimanenze",
             "type": "integer",
-            "description": "(Totale rimanenze al 31/12/2025 / Ricavi delle vendite e delle prestazioni 2025) * 365."
+            "description": "(Totale rimanenze al 31/12/2025 / Ricavi delle vendite e delle prestazioni 2025) * 365, arrotondato half-up all'intero."
           },
           {
             "name": "copertura_acconti_pct",
-            "type": "string",
-            "description": "Rapporto percentuale tra acconti clienti (voce D.6 OIC) e rimanenze totali; N/D quando lo schema IFRS non espone una riga separata."
+            "type": "number",
+            "description": "Rapporto percentuale (arrotondato half-up a 1 decimale) tra acconti da clienti (voce D.6 OIC; voce Acconti da clienti nella nota passività correnti per Fidia IFRS) e rimanenze totali; N/D per Tiesse Robot S.p.A., il cui schema IFRS non espone una riga di stato patrimoniale comparabile a OIC D.6."
           },
           {
             "name": "menzione_ai_relazione",
@@ -113,7 +114,7 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "description": "Machine-readable JSON distribution containing verified pilot aggregates and all 10 company records."
+      "description": "Machine-readable JSON distribution (v1.0.2) containing verified pilot aggregates and all 10 company records."
     }
   ]
 }

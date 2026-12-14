@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.1",
+  "version": "1.0.2",
   "dataset": "yempik-research-manifattura-commessa-2025-pilota",
   "title": "Italian Custom-Order Manufacturing 2025: 10 Statutory Financial Statements Pilot (Turin, Brescia, Bergamo)",
   "title_it": "Manifattura italiana su commessa 2025: pilota 10 bilanci ufficiali (Torino, Brescia, Bergamo)",
@@ -22,15 +22,20 @@
     "revenues_2024_eur_m": 400.4,
     "revenues_yoy_pct": -10.3,
     "inventory_2025_eur_m": 202.3,
-    "inventory_share_of_revenues_pct": 56.0,
+    "inventory_share_of_revenues_pct": 56.3,
     "inventory_days_aggregate": 205,
-    "advances_coverage_aggregate_pct": 66.6,
+    "inventory_days_median": 161.5,
+    "advances_eur_m": 134.7,
+    "advances_coverage_inventory_base_eur_m": 196.6,
+    "advances_coverage_companies": 9,
+    "advances_coverage_aggregate_pct": 68.5,
+    "advances_coverage_oic_only_pct": 69.2,
     "headcount_avg_total": 1192.5,
     "white_collar_total": 707.5,
     "white_collar_pct": 59.3,
     "blue_collar_total": 480.0,
     "blue_collar_pct": 40.3,
-    "white_collar_majority_companies": 9,
+    "white_collar_outnumbering_blue_collar_companies": 9,
     "districts": {
       "brescia_bergamo": {
         "companies": 6,
@@ -108,11 +113,11 @@
       "dipendenti_medi_art2427": 79.0,
       "colletti_bianchi": 53.0,
       "operai": 27.0,
-      "pct_colletti_bianchi": 66.2,
+      "pct_colletti_bianchi": 66.3,
       "giorni_rimanenze": 77,
       "copertura_acconti_pct": null,
       "menzione_ai_relazione": "solo_macro",
-      "nota_pubblica": "Impianti robotizzati custom; AI citata solo nel quadro macroeconomico; R&S su sistemi robotici e software"
+      "nota_pubblica": "Impianti robotizzati custom; AI citata solo nel quadro macroeconomico; ripartizione organico al 31/12/2025 su 80 addetti (media annua 78.97)"
     },
     {
       "azienda": "Faccin S.p.A.",
@@ -154,7 +159,7 @@
       "giorni_rimanenze": 80,
       "copertura_acconti_pct": 69.2,
       "menzione_ai_relazione": "no",
-      "nota_pubblica": "Centri di lavoro CNC su commessa (aerospace e compositi); EBITDA 31.6% e utile netto 6.83M nel 2025"
+      "nota_pubblica": "Centri di lavoro CNC su commessa (aerospace e compositi); EBITDA 10.17M (31.6% su Valore della Produzione / 32.1% su ricavi A.1) e utile netto 6.83M nel 2025"
     },
     {
       "azienda": "Eurotherm S.p.A.",

@@ -2,10 +2,10 @@ azienda,provincia,principio_contabile,esercizio,dipendenti_medi_art2427,colletti
 Automha S.p.A.,BG,OIC,2025,126.0,102.0,24.0,81.0,417,78.6,no,Magazzini automatici su misura; lavori in corso su ordinazione coperti al 78.6% dagli acconti clienti
 Saet S.p.A.,TO,OIC,2025,163.0,125.0,38.0,76.7,191,82.8,si_operativo,Due progetti AI operativi in Relazione sulla Gestione: InduAgent AI (offline/online su impianti) e DocAI (traduzione tecnica DXF/PLC)
 Fidia S.p.A. (Capogruppo),TO,IFRS,2025,89.5,65.5,24.0,73.2,79,38.7,si_operativo,Progetto AI operativo in Relazione sulla Gestione: ASK FIDIA base di conoscenza generativa con EKR
-Tiesse Robot S.p.A.,BS,IFRS,2025,79.0,53.0,27.0,66.2,77,N/D,solo_macro,Impianti robotizzati custom; AI citata solo nel quadro macroeconomico; R&S su sistemi robotici e software
+Tiesse Robot S.p.A.,BS,IFRS,2025,79.0,53.0,27.0,66.3,77,N/D,solo_macro,Impianti robotizzati custom; AI citata solo nel quadro macroeconomico; ripartizione organico al 31/12/2025 su 80 addetti (media annua 78.97)
 Faccin S.p.A.,BS,OIC,2025,107.0,63.0,44.0,58.9,132,107.3,no,Macchine speciali per deformazione lamiera; cita Industria 5.0 e nuovi magazzini automatici
 Buffoli Transfer S.p.A.,BS,OIC,2025,87.0,48.0,37.0,55.2,296,75.1,si_operativo,Macchine transfer CNC chiavi in mano; cita intelligenza artificiale applicata all'industria e sviluppo software in R&S
-Belotti S.p.A.,BG,OIC,2025,85.0,44.0,40.0,51.8,80,69.2,no,Centri di lavoro CNC su commessa (aerospace e compositi); EBITDA 31.6% e utile netto 6.83M nel 2025
+Belotti S.p.A.,BG,OIC,2025,85.0,44.0,40.0,51.8,80,69.2,no,Centri di lavoro CNC su commessa (aerospace e compositi); EBITDA 10.17M (31.6% su Valore della Produzione / 32.1% su ricavi A.1) e utile netto 6.83M nel 2025
 Eurotherm S.p.A.,TO,OIC,2025,72.0,37.0,35.0,51.4,56,153.7,no,Impianti di verniciatura su misura; crescita ricavi +23.0% nel 2025 con rimanenze coperte al 153.7% dagli acconti
 Vigel S.p.A.,TO,OIC,2025,160.0,80.0,77.0,50.0,347,5.6,solo_macro,Macchine speciali e centri di lavoro multi-mandrino; AI citata solo nel quadro macroeconomico
 Gnutti Transfer S.p.A.,BS,OIC,2025,224.0,90.0,134.0,40.2,213,48.1,no,Macchine transfer su commessa; crescita ricavi +22.6% nel 2025 e Academy tecnica interna IFTS

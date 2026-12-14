@@ -2,8 +2,9 @@ cff-version: 1.2.0
 title: "Yempik Research: Manifattura italiana su commessa (Pilota 10 bilanci 2025)"
 message: "If you use this dataset or reference these findings, please cite it using the metadata below."
 type: dataset
-version: "1.0.0"
-date-released: "2026-12-10"
+version: "1.0.2"
+date-released: "2026-12-14"
+doi: "10.5281/zenodo.25187851"
 license: CC-BY-4.0
 url: "https://www.yempik.com/ricerca/commesse-manifattura"
 repository-code: "https://github.com/yempik-ai/research"
@@ -24,9 +25,10 @@ keywords:
   - "working capital"
   - "open data"
 abstract: >-
-  Verified open dataset extracted from 10 official statutory financial statements
+  Open dataset extracted from 10 official statutory financial statements
   (FY 2025) of Italian custom-order machinery and industrial plant builders across
-  Turin, Brescia, and Bergamo (359.3M EUR combined revenues, 1,192.5 average employees):
-  white-collar vs blue-collar headcount mix (art. 2427 c.c.), inventory and work-in-progress
-  days, customer advances coverage (OIC D.6), and operational AI projects declared in
-  2025 management reports.
+  Turin, Brescia, and Bergamo (EUR 359.3M combined revenues, 1,192.5 average employees):
+  white-collar vs shop-floor headcount mix (art. 2427 c.c.), inventory and work-in-progress
+  days (205 aggregate, 161.5 median), like-for-like customer advances coverage across
+  9 reporting companies (68.5%, OIC D.6 and Fidia IFRS standalone advances), and
+  operational AI projects documented in 2025 management reports.

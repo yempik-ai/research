@@ -1,11 +1,15 @@
 {
-  "title": "Yempik Research: Italian Custom-Order Manufacturing 2025 (10 Statutory Financial Statements Pilot)",
-  "description": "Open dataset, reproducible verification script, editorial charts, and statutory extraction methodology analyzing FY 2025 official financial statements of 10 Italian engineer-to-order machinery and industrial plant builders across Turin, Brescia, and Bergamo (EUR 359.3M combined revenues, 1,192.5 average employees). Measures white-collar vs shop-floor workforce mix (art. 2427 Italian Civil Code), inventory days, customer advances coverage (OIC line D.6), and operational AI adoption documented in Management Reports.",
+  "title": "Yempik Research: Italian Custom-Order Manufacturing 2025 (10 Statutory Financial Statements Pilot, v1.0.2)",
+  "description": "Open dataset, verification script, editorial charts, and statutory extraction methodology analyzing FY 2025 official financial statements of 10 Italian engineer-to-order machinery and industrial plant builders across Turin, Brescia, and Bergamo (EUR 359.3M combined revenues, 1,192.5 average employees). Measures white-collar vs shop-floor workforce mix (art. 2427 Italian Civil Code), inventory share (56.3%) and days (205 aggregate, 161.5 median), like-for-like customer advances coverage across 9 reporting companies (68.5%, OIC line D.6 plus Fidia IFRS standalone advances line), and operational AI adoption documented in Management Reports.",
   "upload_type": "dataset",
   "license": "cc-by-4.0",
   "creators": [
     {
       "name": "Zarrelli, Raffaele",
+      "affiliation": "Yempik (Turin, Italy)"
+    },
+    {
+      "name": "Yempik Research",
       "affiliation": "Yempik (Turin, Italy)"
     }
   ],

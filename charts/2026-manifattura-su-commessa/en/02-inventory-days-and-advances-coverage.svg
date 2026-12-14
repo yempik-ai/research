@@ -6,19 +6,18 @@
     .rule { stroke: #DEDDD6; stroke-width: 1; }
     .rule-strong { stroke: #101110; stroke-width: 1.25; }
     .kicker { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; letter-spacing: 0.08em; fill: #61615B; font-weight: 500; }
-    .title { font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; font-size: 28px; font-weight: 400; fill: #101110; letter-spacing: -0.02em; }
+    .title { font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; font-size: 27px; font-weight: 400; fill: #101110; letter-spacing: -0.02em; }
     .subtitle { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; fill: #52524C; }
     .label { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 14px; fill: #101110; font-weight: 500; }
     .label-muted { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #61615B; }
     .val { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; fill: #101110; font-weight: 600; }
     .val-light { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #F5F5F2; font-weight: 600; }
     .footer { font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #61615B; }
-    .brand { font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #101110; letter-spacing: -0.02em; }
-    .accent-dot { fill: #E9683C; }
     .bar-orange { fill: #E9683C; }
     .bar-ink { fill: #101110; }
     .bar-muted { fill: #8C8C84; }
     .bar-sand { fill: #D5D3C9; }
+    .bar-residual { fill: #A6A49B; }
     .ref-line { stroke: #101110; stroke-width: 1.5; stroke-dasharray: 4 4; }
   </style>
 
@@ -26,14 +25,14 @@
   <polygon points="0,0 982,0 1000,18 1000,620 18,620 0,602" fill="#F0EFEA" stroke="#DEDDD6" stroke-width="1.5"/>
   <rect x="44" y="34" width="36" height="3" fill="#E9683C"/>
   <text class="kicker" x="44" y="60">YEMPIK RESEARCH 2026 / FIGURE 02 / WORKING CAPITAL &amp; CUSTOMER ADVANCES</text>
-  <text class="title" x="44" y="96">EUR 202.3M tied up in inventory, 66.6% covered by customer advances</text>
-  <text class="subtitle" x="44" y="122">Inventory days on FY 2025 revenue and customer advances coverage (OIC line D.6). Orange: coverage above 100%.</text>
+  <text class="title" x="44" y="96">EUR 202.3M in inventory, 68.5% covered by advances (9 firms)</text>
+  <text class="subtitle" x="44" y="122">Inventory days on FY 2025 revenues (56.3% aggregate) and customer advances (OIC D.6 + Fidia IFRS). Orange: above 100%.</text>
   <line class="rule" x1="44" y1="140" x2="956" y2="140"/>
   
     <rect x="44" y="152" width="12" height="12" class="bar-orange"/>
     <text class="label-muted" x="62" y="163">ADVANCES &gt;= 100% OF INVENTORY</text>
     <rect x="355" y="152" width="12" height="12" class="bar-ink"/>
-    <text class="label-muted" x="373" y="163">ADVANCES &lt; 100% OR IFRS</text>
+    <text class="label-muted" x="373" y="163">ADVANCES &lt; 100% OR N/A</text>
     <line class="ref-line" x1="481" y1="190" x2="481" y2="546"/>
     <text class="val" x="489" y="186">Aggregate 205 d</text>
     <text class="label-muted" x="956" y="186" text-anchor="end">ADVANCES / INV.</text>
@@ -99,6 +98,6 @@
       <text class="val" x="956" y="522" text-anchor="end" fill="#101110">153.7%</text>
     
   <line class="rule" x1="44" y1="566" x2="956" y2="566"/>
-  <text class="footer" x="44" y="594">Source: Yempik Research (2026) from FY 2025 InfoCamere filings &amp; Fidia IR (CC BY 4.0)</text>
+  <text class="footer" x="44" y="594">Source: Yempik Research (2026, v1.0.2) from FY 2025 InfoCamere filings &amp; Fidia IR (CC BY 4.0)</text>
   <text class="footer" x="956" y="594" text-anchor="end">yempik.com/en/research/custom-order-manufacturing</text>
 </svg>
