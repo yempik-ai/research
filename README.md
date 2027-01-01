@@ -76,5 +76,6 @@ Any cited company wishing to provide context notes, clarifications, or project u
 - Interactive report (Italian): [https://www.yempik.com/ricerca/commesse-manifattura](https://www.yempik.com/ricerca/commesse-manifattura)
 - Interactive report (English): [https://www.yempik.com/en/research/custom-order-manufacturing](https://www.yempik.com/en/research/custom-order-manufacturing)
 - Methodology: [METHODOLOGY.md](./METHODOLOGY.md)
+- Technical office AI acceptance testing (MIT CLI + CC BY 4.0 protocol): [yempik-ai/collaudo](https://github.com/yempik-ai/collaudo) ([IT](https://www.yempik.com/protocollo-ufficio-tecnico-ai) / [EN](https://www.yempik.com/en/technical-office-ai-acceptance-test))
 - Yempik website: [https://www.yempik.com](https://www.yempik.com)
 - Research lead: [Raffaele Zarrelli](https://www.yempik.com/raffaele-zarrelli) (AI Architect & Founder) with [Simone Bova](https://www.yempik.com/simone-bova) (CTO & Founder)
